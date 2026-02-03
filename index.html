@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Be My Valentine?</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <canvas id="confetti-canvas"></canvas>
+    <div class="parallax-layer" id="parallaxBg"></div>
+    
+    <div id="app">
+        <!-- Content will be loaded here by script.js -->
+    </div>
+
+    <!-- Setup Form (Hidden by default, shown via JS if no params) -->
+    <div id="setup" class="setup-container hidden">
+        <h1>Create Your Valentine ❤️</h1>
+        <label>Your Name:</label>
+        <input type="text" id="senderInput" placeholder="e.g. Anthony">
+        
+        <label>Partner's Name:</label>
+        <input type="text" id="recipientInput" placeholder="e.g. My Love">
+        
+        <label>Start Date:</label>
+        <input type="date" id="dateInput">
+        
+        <label>Memory Image/Video URL:</label>
+        <input type="text" id="mediaInput" placeholder="Link to .jpg, .png, or .mp4">
+        
+        <label>Where did you first meet?</label>
+        <select id="locationInput">
+            <option value="In the car 🚗">In the car 🚗</option>
+            <option value="At the park 🌳">At the park 🌳</option>
+            <option value="At a cafe ☕">At a cafe ☕</option>
+            <option value="At school 🏫">At school 🏫</option>
+            <option value="At a party 🎉">At a party 🎉</option>
+            <option value="Online 💻">Online 💻</option>
+            <option value="At work 💼">At work 💼</option>
+            <option value="At the beach 🏖️">At the beach 🏖️</option>
+            <option value="At the gym 🏋️">At the gym 🏋️</option>
+            <option value="At a concert 🎵">At a concert 🎵</option>
+            <option value="At a restaurant 🍽️">At a restaurant 🍽️</option>
+        </select>
+
+        <label>Theme:</label>
+        <select id="themeInput">
+            <option value="roses">Roses 🌹 (Red/White)</option>
+            <option value="stars">Stars ✨ (Gold/Midnight)</option>
+            <option value="hearts">Hearts 💕 (Pink/Pastel)</option>
+        </select>
+
+        <button class="btn btn-primary" onclick="createLink()">Create Link 🔗</button>
+        
+        <div id="linkContainer" class="hidden" style="margin-top: 15px;">
+            <p>Share this link with your partner:</p>
+            <input type="text" id="shareLink" readonly style="background: #f8f9fa; color: #555;">
+            <button class="btn btn-secondary" onclick="copyLink()">Copy Link</button>
+        </div>
+    </div>
+
+    <script src="config.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
